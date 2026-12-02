@@ -1,4 +1,4 @@
-<img src="brand/icon/icon-notion-slides-on-obsidian-512.png" align="left" width="128" hspace="16" alt="notion-slides icon">
+<img src="icons/icon.png" align="left" width="128" hspace="16" alt="notion-slides icon">
 
 <h3>notion-slides</h3>
 
